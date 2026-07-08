@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# 옵시디언 사용자별 설정·캐시 (사람마다 다름 → 공유 X)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# 클로드코드 로컬 상태
+.claude/settings.local.json
+
+# 로컬 전용 미디어 (원하면 주석 해제)
+# *.webm
+# *.mp3
+# *.mp4
